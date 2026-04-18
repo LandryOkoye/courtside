@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,300;1,400&family=Cormorant+Garamond:ital,wght@1,300;1,400;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Georgia", "Cormorant Garamond", serif;
+  
+  --color-brand-bg: #050505;
+  --color-brand-surface: #0a0a0a;
+  --color-brand-card: #121212;
+  --color-brand-border: rgba(255, 255, 255, 0.08);
+  --color-brand-accent: #f27d26;
+  --color-brand-muted: #888888;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-white font-sans antialiased overflow-x-hidden;
+  }
+}
+
+.sophisticated-card {
+  @apply bg-brand-card border border-brand-border rounded-xl transition-all duration-300;
+}
+
+.sophisticated-card:hover {
+  @apply border-white/20 shadow-2xl shadow-brand-accent/5;
+}
+
+.data-label {
+  @apply text-[10px] uppercase tracking-[0.2em] text-brand-muted font-sans font-semibold;
+}
+
+.prediction-pill {
+  @apply bg-white/[0.03] border border-white/[0.05] rounded-full px-4 py-2 flex justify-between items-center;
+}
+
+.nav-item {
+  @apply text-xs uppercase tracking-widest text-brand-muted flex items-center gap-3 cursor-pointer transition-colors duration-200 hover:text-white;
+}
+
+.nav-item.active {
+  @apply text-white;
+}
+
+.nav-dot {
+  @apply w-1.5 h-1.5 bg-brand-accent rounded-full;
+}
+
+.nba-gradient {
+  background: linear-gradient(135deg, #1d428a 0%, #c8102e 100%);
+}
+
+
